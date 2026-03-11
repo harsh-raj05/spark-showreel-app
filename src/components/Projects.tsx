@@ -62,12 +62,13 @@ const Projects = () => {
                 transition={{ delay: i * 0.1, duration: 0.5 }}
                 className="glass rounded-xl p-6 shadow-card group hover:border-primary/30 hover:shadow-glow transition-all duration-300"
               >
+                {/* Terminal bar */}
                 <div className="flex items-center gap-1.5 mb-4">
                   <span className="w-2.5 h-2.5 rounded-full bg-destructive/70" />
                   <span className="w-2.5 h-2.5 rounded-full bg-accent/70" />
                   <span className="w-2.5 h-2.5 rounded-full bg-primary/70" />
                   <span className="ml-3 text-xs font-mono text-muted-foreground">
-                    {project.title.toLowerCase().replace(/\s+/g, "-")}.jsx
+                    {project.title.toLowerCase().replace(/\s+/g, "-")}.tsx
                   </span>
                 </div>
 
@@ -78,6 +79,7 @@ const Projects = () => {
                   {project.description}
                 </p>
 
+                {/* Tech tags */}
                 <div className="flex flex-wrap gap-2 mb-5">
                   {project.tech.map((t) => (
                     <span
@@ -89,6 +91,7 @@ const Projects = () => {
                   ))}
                 </div>
 
+                {/* Links */}
                 <div className="flex gap-3">
                   <Button
                     variant="outline"

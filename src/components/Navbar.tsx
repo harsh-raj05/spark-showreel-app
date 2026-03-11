@@ -28,10 +28,12 @@ const Navbar = () => {
       }`}
     >
       <div className="container mx-auto flex items-center justify-between px-6 py-4">
+        {/* Logo */}
         <a href="#home" className="text-xl font-bold text-gradient font-mono">
           &lt;Dev /&gt;
         </a>
 
+        {/* Desktop links */}
         <ul className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => (
             <li key={link.href}>
@@ -45,6 +47,7 @@ const Navbar = () => {
           ))}
         </ul>
 
+        {/* Mobile toggle */}
         <button
           className="md:hidden text-foreground"
           onClick={() => setIsOpen(!isOpen)}
@@ -54,6 +57,7 @@ const Navbar = () => {
         </button>
       </div>
 
+      {/* Mobile menu */}
       <AnimatePresence>
         {isOpen && (
           <motion.div
