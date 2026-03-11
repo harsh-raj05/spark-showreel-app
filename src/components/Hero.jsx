@@ -8,13 +8,11 @@ const Hero = () => {
       id="home"
       className="relative min-h-screen flex items-center justify-center bg-gradient-hero overflow-hidden"
     >
-      {/* Decorative grid */}
       <div className="absolute inset-0 opacity-[0.03]" style={{
         backgroundImage: "linear-gradient(hsl(var(--primary)) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--primary)) 1px, transparent 1px)",
         backgroundSize: "60px 60px",
       }} />
 
-      {/* Glow orb */}
       <div className="absolute top-1/4 -right-32 w-96 h-96 rounded-full bg-primary/10 blur-[120px]" />
       <div className="absolute bottom-1/4 -left-32 w-72 h-72 rounded-full bg-accent/10 blur-[100px]" />
 
@@ -24,7 +22,6 @@ const Hero = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
         >
-          {/* Terminal-style greeting */}
           <p className="font-mono text-primary text-sm mb-4 tracking-wider">
             $ hello world —
           </p>
@@ -39,7 +36,6 @@ const Hero = () => {
             <span className="text-primary">|</span> Problem Solver
           </p>
 
-          {/* CTA Buttons */}
           <div className="flex flex-wrap justify-center gap-4 mb-10">
             <Button
               size="lg"
@@ -58,7 +54,6 @@ const Hero = () => {
             </Button>
           </div>
 
-          {/* Social icons */}
           <div className="flex justify-center gap-5">
             {[
               { icon: Github, href: "https://github.com", label: "GitHub" },
@@ -79,7 +74,6 @@ const Hero = () => {
           </div>
         </motion.div>
 
-        {/* Scroll indicator */}
         <motion.div
           className="absolute bottom-10 left-1/2 -translate-x-1/2"
           animate={{ y: [0, 8, 0] }}

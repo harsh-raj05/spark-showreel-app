@@ -18,7 +18,6 @@ const About = () => {
           <div className="w-16 h-1 bg-gradient-primary rounded-full mb-8" />
 
           <div className="grid md:grid-cols-3 gap-8">
-            {/* Text */}
             <div className="md:col-span-2">
               <p className="text-muted-foreground leading-relaxed text-lg mb-6">
                 I'm a passionate Computer Science student with a deep interest in
@@ -34,7 +33,6 @@ const About = () => {
               </p>
             </div>
 
-            {/* Quick stats */}
             <div className="flex flex-col gap-4">
               {[
                 { icon: Code2, label: "Languages", value: "5+" },

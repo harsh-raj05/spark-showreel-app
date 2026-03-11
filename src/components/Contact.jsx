@@ -10,7 +10,7 @@ const Contact = () => {
   const { toast } = useToast();
   const [form, setForm] = useState({ name: "", email: "", message: "" });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = (e) => {
     e.preventDefault();
     toast({ title: "Message sent!", description: "Thanks for reaching out. I'll get back to you soon." });
     setForm({ name: "", email: "", message: "" });
@@ -32,7 +32,6 @@ const Contact = () => {
           <div className="w-16 h-1 bg-gradient-primary rounded-full mb-12 mx-auto" />
 
           <div className="grid md:grid-cols-2 gap-10">
-            {/* Form */}
             <form onSubmit={handleSubmit} className="space-y-5">
               <Input
                 placeholder="Your Name"
@@ -65,7 +64,6 @@ const Contact = () => {
               </Button>
             </form>
 
-            {/* Info */}
             <div className="flex flex-col justify-center gap-6">
               <p className="text-muted-foreground leading-relaxed">
                 Feel free to reach out if you want to collaborate, have a question,

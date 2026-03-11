@@ -17,7 +17,6 @@ const Education = () => {
           </h2>
           <div className="w-16 h-1 bg-gradient-primary rounded-full mb-12 mx-auto" />
 
-          {/* Timeline */}
           <div className="relative border-l-2 border-border pl-8 space-y-10">
             {[
               {
@@ -41,7 +40,6 @@ const Education = () => {
                 transition={{ delay: i * 0.15, duration: 0.5 }}
                 className="relative"
               >
-                {/* Dot */}
                 <div className="absolute -left-[2.55rem] top-1 w-5 h-5 rounded-full bg-background border-2 border-primary flex items-center justify-center">
                   <GraduationCap size={10} className="text-primary" />
                 </div>
