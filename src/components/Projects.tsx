@@ -65,8 +65,8 @@ const Projects = () => {
                 {/* Terminal bar */}
                 <div className="flex items-center gap-1.5 mb-4">
                   <span className="w-2.5 h-2.5 rounded-full bg-destructive/70" />
-                  <span className="w-2.5 h-2.5 rounded-full bg-yellow-500/70" />
-                  <span className="w-2.5 h-2.5 rounded-full bg-green-500/70" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-accent/70" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-primary/70" />
                   <span className="ml-3 text-xs font-mono text-muted-foreground">
                     {project.title.toLowerCase().replace(/\s+/g, "-")}.tsx
                   </span>
